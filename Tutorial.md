@@ -7,7 +7,7 @@ usage: BinBlast.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
 ************************************************************************
 
 Developed by Arkadiy Garber; University of Montana, Biological Sciences
-Please send comments and inquiries to rkdgarber@gmail.com
+Please send comments and inquiries to arkadiy.garber@mso.umt.edu
 ************************************************************************
 
 optional arguments:

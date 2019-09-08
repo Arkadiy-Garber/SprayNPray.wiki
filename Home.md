@@ -9,6 +9,13 @@ Welcome to the BinBlaster wiki!
 `./setup.sh`
 
 `conda activate binblast`
+or
+`source activate binblast`
+ (depending on the version you have)
+
+Do not worry about the dependices after conda isntallation. Just type:
+
+`source deactivate` when finished using the program.
 
 
 ## Installation without conda (not recommended):

@@ -1,7 +1,7 @@
 Welcome to the BinBlaster wiki!
 
 ### Help Menu:
-usage: binblast.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
+usage: BinBlast.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
                      [-t T]
 
 ************************************************************************
@@ -26,5 +26,9 @@ optional arguments:
 
   -t [int]      Number of threads to use for DIAMOND BLAST
 
+### Sample command if providing contigs belonging to a metagenome bin:
+`./BinBlast -g mybin1.fasta -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
 
+### Sample command if providing open reading frames belonging to a metagenome bin:
+`./BinBlast -o mybin1-ORFs.faa -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
 

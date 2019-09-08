@@ -11,11 +11,20 @@ Please send comments and inquiries to rkdgarber@gmail.com
 ************************************************************************
 
 optional arguments:
+
   -h, --help    show this help message and exit
-  -fasta FASTA  Input assembly
-  -ref REF      Input reference protein database: nr
-  -bam BAM      Input sorted BAM file
-  -out OUT      Name output file
-  -t T          number of threads to use for DIAMOND BLAST
+
+  -g [file]     Input bin/assembly in FASTA format
+
+  -o [file]     Input ORFs from bin/assembly in FASTA amino acid format
+
+  -ref [file]   Input reference protein database (recommended: nr)
+
+  -bam [file]   Input sorted BAM file with coverage info (optional)
+
+  -out [file]   Name output file
+
+  -t [int]      Number of threads to use for DIAMOND BLAST
+
 
 

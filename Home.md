@@ -13,7 +13,7 @@ or
 `source activate binblast`
  (depending on the version you have)
 
-Do not worry about the dependices after conda isntallation. Just type:
+Do not worry about the dependices after conda installation. Just type:
 
 `source deactivate` when finished using the program.
 

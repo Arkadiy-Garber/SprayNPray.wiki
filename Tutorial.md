@@ -1,13 +1,13 @@
 Welcome to the BinBlaster wiki!
 
 ### Help Menu:
-usage: BinBlast.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
+usage: spray-and-pray.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
                      [-t T]
 
 ************************************************************************
 
 Developed by Arkadiy Garber; University of Montana, Biological Sciences
-Please send comments and inquiries to arkadiy.garber@mso.umt.edu
+Please send comments and inquiries to agarber4@asu.edu
 ************************************************************************
 
 optional arguments:
@@ -27,8 +27,8 @@ optional arguments:
   -t [int]      Number of threads to use for DIAMOND BLAST
 
 ### Sample command if providing contigs belonging to a metagenome bin:
-`./BinBlast -g mybin1.fasta -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
+`./spray-and-pray -g mybin1.fasta -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
 
 ### Sample command if providing open reading frames belonging to a metagenome bin:
-`./BinBlast -o mybin1-ORFs.faa -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
+`./spray-and-pray -o mybin1-ORFs.faa -ref /path/to/nr.faa -bam assemblyCovereage.sorted.bam -out mybin1.summary.csv -t 4`
 

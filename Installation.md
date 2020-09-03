@@ -1,4 +1,4 @@
-Welcome to the BinBlaster wiki!
+Welcome to the pray-and-pray wiki!
 
 ## Installation using conda:
 

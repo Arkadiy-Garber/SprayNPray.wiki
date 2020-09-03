@@ -1,4 +1,4 @@
-Welcome to the BinBlaster wiki!
+Welcome to the spray-and-pray wiki!
 
 ### Help Menu:
 usage: spray-and-pray.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]

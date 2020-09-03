@@ -2,18 +2,18 @@ Welcome to the BinBlaster wiki!
 
 ## Installation using conda:
 
-`git clone https://github.com/Arkadiy-Garber/BinBlaster.git`
+`git clone https://github.com/Arkadiy-Garber/spray-and-pray.git`
 
-`cd BinBlaster`
+`cd spray-and-pray`
 
 `./setup.sh`
 
-`conda activate binblast`
+`conda activate sprayandpray`
 or
-`source activate binblast`
- (depending on the version you have)
+`source activate sprayandpray`
+ (depending on the version of Conda that you have)
 
-Do not worry about the dependices after conda installation. Just type:
+Do not worry about the dependencies after conda installation. Just type:
 
 `source deactivate` when finished using the program.
 

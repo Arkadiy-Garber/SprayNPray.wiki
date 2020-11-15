@@ -1,17 +1,16 @@
-Welcome to the pray-and-pray wiki!
+Welcome to the SprayNPray wiki!
 
 ## Installation using conda:
 
-`git clone https://github.com/Arkadiy-Garber/spray-and-pray.git`
+`git clone https://github.com/Arkadiy-Garber/SprayNPray.git`
 
-`cd spray-and-pray`
+`cd SprayNPray`
 
-`./setup.sh`
+`bash setup.sh`
 
 `conda activate sprayandpray`
 or
 `source activate sprayandpray`
- (depending on the version of Conda that you have)
 
 Do not worry about the dependencies after conda installation. Just type:
 

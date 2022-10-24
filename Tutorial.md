@@ -12,6 +12,12 @@ Add the --makedb flag if a diamond database does not already exist for your refe
 
 `spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --makedb`
 
+## Main Output Files
+1. output.csv: Main output summary file, contains all relevant information for each contig: number of genes, length, gene density, GC content, and (importantly) top taxonomic match for each predicted gene.
+2. spraynpray-top100.csv: This lists the top 100 taxonomic matches (along with functional annotation) to each gene. The exact number of top hits can be changed by the user, using the -hits flag.
+4. spraynpray.words.tiff: Word cloud generated from the taxonomic hits listed in the output.csv file.
+
+
 ## Differentiating eukaryotic from prokaryotic contigs
 
 Eukaryotic contigs are often markedly different from bacterial and archaeal contigs due to the low coding densities and lower GC content. Moreover, Prodigal - the software used here for gene prediction - is not designed to identify contigs in eukaryotes. Thus, contigs that are assembled from eukaryotic DNA will have genes that are far and few in between. Taking advantage of these principles, SprayNPray can segragate eukaryotic contigs from the assembly using the --euk flag (the --fa flag will direct the software to generate the FASTA files):
@@ -39,4 +45,28 @@ It is iportant to specify all of the above-referenced taxonomic ranks, as redund
 This will remove all contigs from the matched.fasta file where less than 65% of the genes on the contig do not match the indicated species. And you can set these metrics to whatever taxonomic rank that you'd like, for example, if you only want the Gammaproteobacterial contigs:
 
 `spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --fa -species aeruginosa -genus Pseudomonas -Class Gammaproteobacteria -perc 65`
+
+Taxonomic ranks can also be introduced into the main output summary CSV file using the -lvl argument. For example, instead of listing the top species match to each gene, one can set the following to identify the Phylum of each gene hit:
+
+
+`spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --meta -lvl Phylum`
+
+To incorporate coverage information into binnin:
+
+`spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --meta -bam genome.bam
+
+
+## Identifying bacteria-to-eukaryote HGTs
+
+
+`spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --meta --hgt`
+
+
+## Identifying phages
+
+
+`spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --meta --phage`
+
+
+
 

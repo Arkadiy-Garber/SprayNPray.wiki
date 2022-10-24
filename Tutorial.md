@@ -1,32 +1,4 @@
-Welcome to the spray-and-pray wiki!
-
-### Help Menu:
-usage: spray-and-pray.py [-h] [-fasta FASTA] [-ref REF] [-bam BAM] [-out OUT]
-                     [-t T]
-
-************************************************************************
-
-Developed by Arkadiy Garber; University of Montana, Biological Sciences
-Please send comments and inquiries to agarber4@asu.edu
-************************************************************************
-
-optional arguments:
-
-  -h, --help    show this help message and exit
-
-  -g [file]     Input bin/assembly in FASTA format
-
-  -o [file]     Input ORFs from bin/assembly in FASTA amino acid format
-
-  -ref [file]   Input reference protein database (recommended: nr)
-
-  -bam [file]   Input sorted BAM file with coverage info (optional)
-
-  -out [file]   Name output file
-
-  -t [int]      Number of threads to use for DIAMOND BLAST
-
-> ## Quick-start
+## Quick-start
 
 To run SprayNPray on  single genome assembly:
 
@@ -40,7 +12,7 @@ Add the --makedb flag if a diamond database does not already exist for your refe
 
 `spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --makedb`
 
-> ## Differentiating eukaryotic from prokaryotic contigs
+## Differentiating eukaryotic from prokaryotic contigs
 
 Eukaryotic contigs are often markedly different from bacterial and archaeal contigs due to the low coding densities and lower GC content. Moreover, Prodigal - the software used here for gene prediction - is not designed to identify contigs in eukaryotes. Thus, contigs that are assembled from eukaryotic DNA will have genes that are far and few in between. Taking advantage of these principles, SprayNPray can segragate eukaryotic contigs from the assembly using the --euk flag (the --fa flag will direct the software to generate the FASTA files):
 
@@ -53,7 +25,7 @@ By default this will split the assembly into two separate FASTA files: one with 
 The above command will write contigs with coding densities below 0.2 (genes per kb), as well as GC content between 10 and 40% to a separate FASTA file. As additional metrics, this command will constrain these contigs to those that have an average coverage of less than 10, and minimum length of 10,000 bp. A maximum coding density of 0.2 means that contigs with les than 1 gene per 5 kb are considered Eukaryotic 
 
 
-> ## Differentiating prokaryotic contigs
+## Differentiating prokaryotic contigs
 
 
 Prokaryotes are harder to differentiate from each other. Their GC contents often don't track with phylogeny (with the exception of Bacteria vs Archaea). And even within certain clades or lineages, there can be variation in GC content. Thus, many binning software also use tetranucelotide frequency and read coverage. SprayNPray can do this, and also incorporate codon usage biases to hierarchically cluster contigs. However, the strength of SprayNPray is not in these compositional metrics but rather in taxonomic metrics. Specifically, SprayNPray profiles each contig in an input assembly by querying each gene against a reference database. Some may know the expected taxonomic composition of a sequenced sample. For example, if the microbes of interest in a sample is Pseudomonas aeruginosa, SprayNPray can be invoked like this:

@@ -12,6 +12,10 @@ Add the --makedb flag if a diamond database does not already exist for your refe
 
 `spray-and-pray.py -g genome.fna -ref reference_proteins.faa -t 16 --makedb`
 
+If you created the DIAMOND database outside of the spraynpray conda environment, please be sure to check that the version it was built under exactly matches whatever the current version of DIAMOND is used by SprayNPray. You can check the version by running:
+
+`diamond --version`
+
 ## Main Output Files
 1. output.csv: Main output summary file, contains all relevant information for each contig: number of genes, length, gene density, GC content, and (importantly) top taxonomic match for each predicted gene.
 2. spraynpray-top100.csv: This lists the top 100 taxonomic matches (along with functional annotation) to each gene. The exact number of top hits can be changed by the user, using the -hits flag.
